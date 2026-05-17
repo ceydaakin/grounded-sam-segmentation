@@ -1,7 +1,3 @@
-# Part 3: Mine Game
-
-BLG453E Computer Vision Homework 3 - Part 3
-
 ## Description
 
 Navigate a character through a minefield by detecting facial expressions. When the character approaches a mine, a "shocked" face appears in the bottom-right corner of the screen.
